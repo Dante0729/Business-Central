@@ -1,0 +1,29 @@
+{
+  "id": "ebb3af5c-1359-43e4-bf03-671487f49dad",
+  "name": "BonusRegistration",
+  "publisher": "David Reyes",
+  "version": "1.0.0.0",
+  "brief": "Extension allows to register bonuses for customers.",
+  "description": "Extension allows to register bonuses for customers and generate reports for them.",
+  "url": "http://bcdev/BC",
+  "runtime": "11.0",
+  "application": "26.3.0.0",
+  "idRanges": [
+    {
+      "from": 65400,
+      "to": 65600
+    }
+  ],
+  "features": [
+    "NoImplicitWith"
+  ],
+  "dependencies": [
+  {
+    "id": "6ae16002-df22-46f9-b186-8ee39a874d75",
+    "name": "AddCustomField",
+    "publisher": "David Reyes",
+    "version": "1.0.0.0"
+  }
+]
+
+}
